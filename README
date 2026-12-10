@@ -1,1 +1,4 @@
-The most urgent functions written in Javascript and Python return the n tickets with the highest priority. For example mostUrgent(tickets,2) will return two objects in the array with the highest priority. This was done by first sorting the array based on the objects priority and then using slicing to return the n number of tickets based on the value of n. Python adn Javascript have different methods of doing this and so I needed to dwelve more into both languages to know how to properly use them
+The most urgent functions written in Javascript and Python return the n tickets with the highest priority. 
+For example mostUrgent(tickets,2) will return two objects in the array with the highest priority. 
+This was done by first sorting the array based on the objects priority and then using slicing to return the n number of tickets based on the value of n. Python adn Javascript have different methods of doing this and so I needed to dwelve more into both languages to know how to properly use them
+This is to help test my github.
