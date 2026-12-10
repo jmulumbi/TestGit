@@ -10,10 +10,10 @@ tickets = [
 
 def most_urgent(tickets, n):
     #Sort copied array by priority
-    by_price = sorted(copy_array, key=lambda x: x["priority"])
+    sortedTickets = sorted(tickets, key=lambda x: x["priority"])
     
     #Return sliced values 
-    return by_price[0:n]
+    return sortedTickets[0:n]
     
 print(most_urgent(tickets,2))
 
