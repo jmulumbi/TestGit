@@ -9,8 +9,6 @@ tickets = [
 ]
 
 def most_urgent(tickets, n):
-    #Copy from array
-    copy_array = [*tickets]
     #Sort copied array by priority
     by_price = sorted(copy_array, key=lambda x: x["priority"])
     
