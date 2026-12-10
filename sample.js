@@ -1,6 +1,4 @@
 function mostUrgent(tickets,n){
-    //Edge case to check whether the length of the array is less than n 
-    //If so then false 
     //Spreading the array into a copy
     const copy = [...tickets]
     //Sorting the copied array
